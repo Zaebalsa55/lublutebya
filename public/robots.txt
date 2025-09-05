@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lublutebya.vercel.app/sitemap.xml
